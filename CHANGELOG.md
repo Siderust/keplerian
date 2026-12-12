@@ -5,6 +5,11 @@ All notable changes to this project will be documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.2] - 2026-12-12
+### Fix
+- **docs**: resolve the license link on docs.rs (#12)
+- **docs**: resolve the license link on docs.rs
+
 ## [0.5.1] - 2026-10-21
 
 ### Added
