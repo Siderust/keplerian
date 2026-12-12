@@ -190,7 +190,7 @@ dependencies = [
 
 [[package]]
 name = "keplerian"
-version = "0.5.1"
+version = "0.5.2"
 dependencies = [
  "affn",
  "approx",
