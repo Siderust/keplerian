@@ -36,6 +36,7 @@ jobs:
       - uses: Swatinem/rust-cache@v2
       - run: cargo test --all-targets --all-features
       - run: cargo test --doc --all-features
+      - run: cargo doc --locked --no-deps --all-features
 
   audit:
     name: Audit & Deny
